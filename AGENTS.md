@@ -30,3 +30,4 @@ use the editor.
 <!-- LOVABLE:END -->
 # Agent rules
 - Wallet/contract calls use viem in the browser only (event handlers/useEffect); contract ABI and address live in src/lib/contract.ts so the token config has one source.
+- Chain reads go through `pub` in src/lib/web3.ts (fallback RPC list + multicall) so RPC config lives in one place.
